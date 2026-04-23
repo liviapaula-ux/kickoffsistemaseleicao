@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kickoff: Eleição Geral 26 - iFood Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        .ifood-red { color: #EA1D2C; }
+        .bg-ifood-red { background-color: #EA1D2C; }
+        .bg-ifood-gray { background-color: #F7F7F7; }
+        
+        /* Estilo do Checkbox e Efeito de Conclusão */
+        .check-container input:checked ~ .card-content {
+            opacity: 0.4;
+            text-decoration: line-through;
+            text-decoration-color: #EA1D2C;
+        }
+
+        .custom-checkbox {
+            width: 22px;
+            height: 22px;
+            cursor: pointer;
+            accent-color: #EA1D2C;
+            margin-top: 4px;
+        }
+        
+        .card-item { 
+            @apply bg-white p-5 rounded-2xl shadow-sm border border-gray-200 flex gap-4 transition-all hover:border-ifood-red; 
+        }
+
+        /* Títulos em Vermelho e Detalhes em Preto */
+        .action-title { @apply font-black text-lg leading-tight mb-1 tracking-tight block text-[#EA1D2C] uppercase; }
+        .detail-text { @apply text-sm text-black font-medium mb-2; }
+        .obs-text { @apply text-[10px] font-bold text-gray-400 uppercase tracking-widest mt-2 block border-t border-gray-50 pt-2; }
+        
+        .btn-link { @apply inline-flex items-center gap-2 bg-gray-100 text-gray-800 text-[10px] font-black py-2 px-3 rounded-lg hover:bg-ifood-red hover:text-white transition-all mt-2; }
+        .section-header { @apply sticky top-0 bg-ifood-gray/95 backdrop-blur-sm py-4 z-10 flex items-center gap-3 border-b border-gray-200 mb-6; }
+        
+        /* Botão Menor e Vermelho no Rodapé */
+        .footer-btn { 
+            @apply bg-ifood-red text-white font-black py-3 px-6 rounded-xl text-sm shadow-md hover:bg-red-700 transition-all inline-flex items-center gap-3 active:scale-95;
+        }
+    </style>
+</head>
+<body class="bg-ifood-gray text-[#2D2E2F] pb-32">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 pt-10 pb-12 px-6 shadow-sm">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+            <div>
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 bg-ifood-red rounded-lg flex items-center justify-center shadow-lg">
+                        <span class="text-white font-black text-xs">iF</span>
+                    </div>
+                    <span class="text-ifood-red font-black text-xs uppercase tracking-widest italic">Kickoff 2026</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-black tracking-tighter text-black">Eleição Geral de Benefícios</h1>
+                <p class="text-gray-500 text-lg mt-2 max-w-lg font-medium italic">Checklist de pautas e alinhamento de frentes.</p>
+            </div>
+            
+            <!-- Janela Crítica -->
+            <div class="bg-black p-6 rounded-[28px] shadow-2xl text-white min-w-[280px]">
+                <h2 class="text-gray-500 font-bold uppercase text-[10px] tracking-widest mb-4">Período da Eleição</h2>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-[10px] font-bold text-gray-400 uppercase">Abertura: 15/06</span>
+                        <span class="font-black text-xl italic text-ifood-red">08:00h</span>
+                    </div>
+                    <div class="h-px bg-white/10"></div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[10px] font-bold text-gray-400 uppercase">Encerramento: 22/06</span>
+                        <span class="font-black text-xl italic">23:59h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 mt-12">
+        
+        <!-- FRENTE: CONTEÚDO (9 ITENS) -->
+        <section class="mb-16">
+            <div class="section-header">
+                <span class="text-2xl">✍️</span>
+                <h2 class="text-2xl font-black tracking-tight">Frente: Conteúdo</h2>
+                <span class="bg-black text-white text-[10px] font-bold px-2 py-1 rounded-md">09 TEMAS</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Ajuste conteúdos com IA</span>
+                        <p class="detail-text">Modelo já é autonomo, mas, eventualmente poderemos precisar de ajustes no banner, feed, etc.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item border-l-4 border-l-ifood-red">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Reembolso Flex novo nome</span>
+                        <p class="detail-text">Mudança do nome para: Carteira Flex. Revisão de elegíveis. Pagamento via saldo livre.</p>
+                        <span class="obs-text">Obs: Carteira Flex</span>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Mudança logo Beneflex</span>
+                        <p class="detail-text">Alterações visuais no portal (imagens de telas que não temos autonomia).</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Mudança nome Beneflex</span>
+                        <p class="detail-text">Alterações visuais no portal (conforme estratégia).</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Seguro de Vida</span>
+                        <p class="detail-text">Apenas conteúdo - indicação de beneficiário.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Plano de Saúde para Pais</span>
+                        <p class="detail-text">Estudo de viabilidade e comunicação dedicada.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Otimizar ícones laterais</span>
+                        <p class="detail-text">Reorganizar menu lateral para melhor navegação.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Novo ícone APPs</span>
+                        <p class="detail-text">Nova área de guia rápido direcionando para os ecossistemas de apps.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Ajuste do Feed</span>
+                        <p class="detail-text">Modelo visual do feed e alterações de proporção.</p>
+                    </div>
+                </label>
+            </div>
+        </section>
+
+        <!-- FRENTE: PRODUTO (8 ITENS) -->
+        <section class="mb-16">
+            <div class="section-header">
+                <span class="text-2xl">📦</span>
+                <h2 class="text-2xl font-black tracking-tight">Frente: Produto</h2>
+                <span class="bg-black text-white text-[10px] font-bold px-2 py-1 rounded-md">08 TEMAS</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Acionar botão IA do RH Digital</span>
+                        <p class="detail-text">Entender funcionalidades do botão IA e ativação em produção.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Pagamento via Saldo Livre iFB</span>
+                        <p class="detail-text">Definição de formato, rubricas e extração de relatórios.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item border-l-4 border-l-black">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic text-ifood-red">Previdência Privada</span>
+                        <p class="detail-text">Mudança estrutural e transição de fornecedor.</p>
+                        <a href="https://liviapaula-ux.github.io/previdenciaprivadahipoteses/" target="_blank" class="btn-link">🔗 HIPÓTESES</a>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Melhoria Produto Odontológico</span>
+                        <p class="detail-text">Avaliação de cobertura e novo plano em negociação.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Assistência PET</span>
+                        <p class="detail-text">Novas regras de entrada/saída e cadastro tipo dependente.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item border-2 border-ifood-red bg-red-50/20">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic text-ifood-red">Parametrização exclusão dependentes</span>
+                        <p class="detail-text">Parâmetro de controle para retorno exclusivo em janelas eleitorais.</p>
+                        <a href="https://liviapaula-ux.github.io/fluxodependentes/" target="_blank" class="btn-link bg-ifood-red text-white hover:bg-black">🔗 FLUXO UX</a>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Excluir Idiomas Complementar</span>
+                        <p class="detail-text">Migração completa da funcionalidade para o ecossistema Flex.</p>
+                    </div>
+                </label>
+                <label class="check-container card-item">
+                    <input type="checkbox" class="custom-checkbox">
+                    <div class="card-content">
+                        <span class="action-title italic">Vale alimentação - reajuste sindical</span>
+                        <p class="detail-text">Ajuste de pontos conforme sindicato e grupos flex.</p>
+                    </div>
+                </label>
+            </div>
+        </section>
+
+        <!-- FRENTE: ESTRATÉGIA, RELATÓRIO E SISTEMA -->
+        <section class="mb-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Estratégia & Relatório -->
+                <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="col-span-full">
+                        <h2 class="text-xl font-black mb-4 flex items-center gap-2">💡 Estratégia & Relatório</h2>
+                    </div>
+                    <label class="check-container card-item border-l-4 border-l-amber-400">
+                        <input type="checkbox" class="custom-checkbox">
+                        <div class="card-content">
+                            <span class="action-title italic">Definir Pesquisa</span>
+                            <p class="detail-text">Reformulação do formato da pesquisa de satisfação.</p>
+                        </div>
+                    </label>
+                    <label class="check-container card-item border-l-4 border-l-black">
+                        <input type="checkbox" class="custom-checkbox">
+                        <div class="card-content">
+                            <span class="action-title italic">Definir KPIs eleição</span>
+                            <p class="detail-text">Painéis em tempo real para monitoramento do engajamento.</p>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Sistema -->
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="col-span-full">
+                        <h2 class="text-xl font-black mb-4 flex items-center gap-2">💻 Sistema</h2>
+                    </div>
+                    <label class="check-container card-item">
+                        <input type="checkbox" class="custom-checkbox">
+                        <div class="card-content">
+                            <span class="action-title italic">Acesso Fl's Afastados</span>
+                            <p class="detail-text">Protocolo de segurança para permitir acesso remoto.</p>
+                        </div>
+                    </label>
+                    <label class="check-container card-item">
+                        <input type="checkbox" class="custom-checkbox">
+                        <div class="card-content">
+                            <span class="action-title italic">Carga ciclo mérito</span>
+                            <p class="detail-text">Sincronização de reajustes e méritos no portal.</p>
+                        </div>
+                    </label>
+                    <label class="check-container card-item">
+                        <input type="checkbox" class="custom-checkbox">
+                        <div class="card-content">
+                            <span class="action-title italic">Ajustar Pacote de Estagiários</span>
+                            <p class="detail-text">Migração de pacote para admitidos pré-02/26.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé com Botão PROTÓTIPOS PRODUTOS -->
+        <section class="flex flex-col items-center justify-center py-16 bg-white rounded-[40px] border border-gray-100 shadow-sm">
+            <p class="text-gray-400 font-bold uppercase tracking-[0.2em] text-[10px] mb-6 text-center">Visualização da Interface Final</p>
+            
+            <a href="https://liviapaula-ux.github.io/portalparaeleicaogeralversao28/" target="_blank" class="footer-btn group">
+                <!-- Ícone de Desenvolvimento/Sistema -->
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                </svg>
+                <span>PROTÓTIPOS PRODUTOS</span>
+                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+            </a>
+            
+            <p class="mt-10 text-gray-300 text-[10px] font-black uppercase tracking-widest italic">iFood Benefícios • Eleição 2026</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
